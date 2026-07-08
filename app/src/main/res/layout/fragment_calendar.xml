@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F8FC">
+
+    <!-- ======================================== -->
+    <!-- HEADER -->
+    <!-- ======================================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#5746D2"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Calendar"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btn_today"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hari Ini"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:padding="8dp"
+                android:background="@drawable/bg_today_button"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ======================================== -->
+    <!-- BODY -->
+    <!-- ======================================== -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Month Year + Navigation -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <ImageView
+                    android:id="@+id/btn_prev"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_chevron_left"
+                    android:contentDescription="Previous"
+                    android:padding="4dp"
+                    app:tint="#5746D2" />
+
+                <TextView
+                    android:id="@+id/tv_month_year"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Juni 2026"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1A1A"
+                    android:gravity="center" />
+
+                <ImageView
+                    android:id="@+id/btn_next"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_chevron_right"
+                    android:contentDescription="Next"
+                    android:padding="4dp"
+                    app:tint="#5746D2" />
+            </LinearLayout>
+
+            <!-- Grid Kalender -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="7"
+                android:useDefaultMargins="true">
+
+                <!-- HEADER HARI -->
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Min"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Sen"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Sel"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Rab"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Kam"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Jum"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_columnWeight="1"
+                    android:text="Sab"
+                    android:textSize="12sp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+
+                <!-- 42 TEXTVIEW UNTUK TANGGAL -->
+                <TextView android:id="@+id/tv_day_1" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_2" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_3" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_4" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_5" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_6" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_7" style="@style/CalendarDay" />
+
+                <TextView android:id="@+id/tv_day_8" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_9" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_10" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_11" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_12" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_13" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_14" style="@style/CalendarDay" />
+
+                <TextView android:id="@+id/tv_day_15" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_16" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_17" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_18" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_19" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_20" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_21" style="@style/CalendarDay" />
+
+                <TextView android:id="@+id/tv_day_22" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_23" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_24" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_25" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_26" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_27" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_28" style="@style/CalendarDay" />
+
+                <TextView android:id="@+id/tv_day_29" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_30" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_31" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_32" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_33" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_34" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_35" style="@style/CalendarDay" />
+
+                <TextView android:id="@+id/tv_day_36" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_37" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_38" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_39" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_40" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_41" style="@style/CalendarDay" />
+                <TextView android:id="@+id/tv_day_42" style="@style/CalendarDay" />
+
+            </GridLayout>
+
+            <!-- ======================================== -->
+            <!-- JUDUL DAFTAR TUGAS -->
+            <!-- ======================================== -->
+            <TextView
+                android:id="@+id/tv_task_list_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Daftar Tugas"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:visibility="gone"
+                android:layout_marginTop="20dp" />
+
+            <!-- ======================================== -->
+            <!-- DAFTAR TUGAS -->
+            <!-- ======================================== -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_calendar_tasks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

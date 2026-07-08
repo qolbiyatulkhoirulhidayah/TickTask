@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306265704045",
+    "project_id": "ticktask-b6a79",
+    "storage_bucket": "ticktask-b6a79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306265704045:android:abae57e407c8e9ceee6164",
+        "android_client_info": {
+          "package_name": "com.ticktask.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyBUWUfZXDCR2nGUPuQ7r8ACJmyJSPAIM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

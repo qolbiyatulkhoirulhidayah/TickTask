@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+
+    <path
+        android:strokeColor="#FF0000"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M8.167,14.583C8.167,11.362 10.778,8.75 14,8.75C17.222,8.75 19.833,11.362 19.833,14.583V23.917H8.167V14.583ZM14,2.917V4.667M20.937,5.441L19.812,6.782M24.628,11.834L22.904,12.138M3.372,11.834L5.096,12.138M7.064,5.441L8.188,6.782M3.5,23.917H25.083" />
+
+    <!-- Fill warna di dalam lonceng -->
+    <path
+        android:fillColor="#FFAAAA"
+        android:pathData="M9,14C9,11.2 11.2,9 14,9C16.8,9 19,11.2 19,14V23H9V14Z" />
+</vector>
